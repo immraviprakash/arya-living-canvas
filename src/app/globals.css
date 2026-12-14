@@ -1,0 +1,135 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--edge:5.5vw;--tone:#606264;scrollbar-width:thin}
+body{margin:0;background:#080808;color:#f4f4f2;font:15px Poppins,Arial,sans-serif}
+body:before,#scene,#scene:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-3}
+body:before{background:radial-gradient(ellipse at 95% 38%,var(--tone),transparent 72%),linear-gradient(105deg,#040404 6%,#131313 48%,#373737)}
+#scene{z-index:-2;background:none;overflow:hidden}
+#scene.ready{background:none}
+#scene canvas{display:block;width:100%;height:100%}
+#scene>canvas{position:absolute;inset:-12px;width:calc(100% + 24px);height:calc(100% + 24px)}
+a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}
+button{background:none;border:0;padding:0;min-height:44px}
+a:hover,header button:hover,.actions a:hover,dialog button:hover{color:#90eaff}
+:focus-visible{outline:3px solid #78ebff;outline-offset:5px}
+section:focus{outline:none}
+.skip,.sr{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.skip:focus{clip-path:none;width:auto;height:auto;background:black;z-index:12;top:20px;left:15px}
+header,.scroll,.artist,small,#menu,nav,.actions{display:flex;align-items:center}
+header{position:fixed;z-index:5;text-shadow:0 1px 5px #0009}
+header{top:0;width:100%;justify-content:space-between;padding:2.6vh var(--edge) 4vh;background:linear-gradient(#0007,transparent);font-size:14px}
+.mark{width:36px;display:block}
+svg{display:block;width:100%}
+header nav{gap:3vw;position:absolute;left:50%;transform:translateX(-50%)}
+header a,.actions a{padding:12px 0}
+#menu{gap:14px}
+#menu b{width:28px;height:8px;border-block:1px solid}
+small,.scroll,output{font:500 11px/1.5 Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em;gap:16px}
+img,svg[aria-hidden="true"]{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+header a,header button,#index nav a,#index .close,.scroll,.pager button,.folio-nav button,.folio-nav a,.route button,.signoff a,.piece{-webkit-user-drag:none;user-select:none;-webkit-user-select:none}
+.channel a{-webkit-user-drag:none}
+section{position:relative;--shift:0vh;--clip:0%}
+.stage{min-height:100svh;display:flex;align-items:center;gap:5vw;padding:15vh var(--edge);overflow:clip}
+#cover .stage{height:100svh;padding-block:0;position:relative}
+.lead{width:min(48vw,83vh)}
+small i{display:block;width:34px;height:2px;background:#68d9ff}
+.lead small{font-size:14px;letter-spacing:.19em}
+h1,h2{margin:0}
+#posters .story h2,#contact h2{clip-path:inset(0 0 var(--clip) 0)}
+h1{margin:4vh 0 3.6vh}
+.artist{font-size:clamp(16px,1.58vw,32px);letter-spacing:-.025em;gap:1.5vw}
+.artist b{width:4vw;height:1px;background:#aaa}
+.scroll{position:absolute;left:var(--edge);bottom:4.3vh;gap:14px}
+.scroll span{display:grid;place-items:center;border:1px solid #fff8;width:44px;height:44px;border-radius:50%;font-size:20px}
+.story{width:32%;flex-shrink:0;transform:translateY(var(--shift));text-shadow:0 1px 6px #000}
+.story small{letter-spacing:.1em}
+h2{margin:30px 0;filter:drop-shadow(0 3px 18px #0004)}
+p{line-height:1.65;max-width:48ch;font-size:clamp(15px,1.12vw,21px);text-wrap:pretty}
+.gallery{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.3vw;align-items:center;perspective:1100px}
+.piece{position:relative;transform:translateY(calc(-.42 * var(--shift)));display:block}
+.piece:nth-child(even){transform:translateY(calc(4vh - var(--shift)))}
+.piece img{width:100%;height:auto;max-height:74vh;object-fit:contain;display:block;transition:transform .35s}
+.piece span{position:absolute;right:6px;bottom:6px;background:#111e;color:white;padding:10px;opacity:0;transition:opacity .2s;font-size:12px}
+@media(hover:hover){:where(section:not(#about)) .piece:hover img{transform:scale(1.025) rotateY(-4deg)}:where(section:not(#about)) .piece:hover span{opacity:1}}
+.piece:focus-visible span{opacity:1}
+#contact .stage{justify-content:center;text-align:center;background:linear-gradient(transparent,#0006)}
+.end{width:min(70vw,112vh)}
+.end p,.actions{justify-content:center;margin:3vh auto}
+.actions{gap:3vw;flex-wrap:wrap}
+.actions a{border-bottom:1px solid #aaa}
+#posters .stage{display:block;padding-top:max(82px,13svh)}
+#posters .story{position:relative;width:100%;transform:none;margin-bottom:5vh}
+#posters .gallery{display:block;margin-inline:calc(-1 * var(--edge));padding-inline:var(--edge);padding-bottom:4vh;max-width:none;perspective:none;touch-action:pan-y pinch-zoom;cursor:grab}
+#posters .gallery:focus-visible{outline-offset:-3px}
+#posters .gallery:active{cursor:grabbing}
+/* Lay out each repeat at the same origin so fractional widths rasterize alike. */
+.poster-track{display:grid;width:max-content}
+.poster-set{grid-area:1/1;display:flex;align-items:center;gap:4vw;padding-right:4vw}
+.poster-track[data-visible] .poster-set{will-change:transform;transform:translateZ(0)}
+.poster-track .poster-set[aria-hidden]:first-child{transform:translate3d(-100%,0,0)}
+.poster-track .poster-set[aria-hidden]:last-child{transform:translate3d(100%,0,0)}
+#posters .piece{cursor:inherit}
+#posters .piece{flex:none;width:calc(100vw - 2 * var(--edge));transform:none}
+#posters .piece:nth-child(even){transform:translateY(4vh)}
+#posters .piece img{pointer-events:none;transform:none;transition:transform .28s ease-out}
+@media(prefers-reduced-motion:no-preference){
+ #posters .piece[data-lift] img{transform:translateY(-10px)}
+}
+#posters .piece span{display:none}
+@media(min-width:761px){
+ #posters small{display:none}
+ #posters h2{width:min(32vw,50vh);margin:0}
+ #posters .poster-set{gap:2vw;padding-right:2vw}
+ #posters .piece{width:37vw}
+ #posters img{height:54vh}
+}
+
+dialog{max-width:none;max-height:none;width:100%;height:100dvh;background:#101010;color:white;border:none;padding:0}
+body:has(dialog[open]){overflow:hidden}
+.close{position:fixed;right:var(--edge);top:2vh;z-index:10;padding:0 12px;background:#111}
+#index nav{margin:10vh auto;width:min(84vw,950px);display:block}
+#index a{display:flex;gap:24px;padding:1.1vh 0;align-items:center;border-bottom:1px solid #333;font-size:clamp(18px,3vh,40px);min-height:44px}
+[data-here]{color:#85daff}
+#scale{white-space:nowrap;font-size:14px}
+@media(max-width:760px){
+:root{--edge:6vw}
+header{font-size:13px}
+header nav{gap:5vw}
+header nav a:first-child{display:none}
+.mark{width:29px}
+#menu{gap:8px}
+#menu b{width:20px}
+#scene{background-position:center}
+#cover .stage{background:linear-gradient(90deg,#000a,transparent 95%)}
+.lead{width:min(82vw,78vh);filter:drop-shadow(0 3px 12px #0008)}
+.artist{gap:4vw}
+.scroll,small{font-size:10px;gap:9px}
+.stage{display:block;padding-block:13svh 8svh;background:linear-gradient(transparent,#070707b0 14%,#121212a8 70%,transparent)}
+#cover .stage,#contact .stage{display:flex}
+.story{display:block;width:100%;transform:none;margin-bottom:5vh}
+.story h2{width:86%;margin:24px 0}
+.gallery{max-width:none;grid-template-columns:1fr;gap:7vw}
+.piece:nth-child(n){transform:none}
+.end{width:100%}
+.actions{gap:5vw}
+}
+@media(prefers-reduced-motion:reduce){#scene canvas{display:none}.piece img{transition:none!important;transform:none!important}}
+
+/* Fixed-ratio artwork is a Hero-only recovery image, never a loading frame. */
+#scene:not(.ready) canvas{visibility:hidden}
+#scene[data-cover]:is([data-still],[data-lost],:has(.still)){background:url(/static.webp) center/100% 100% no-repeat}
+@media(max-aspect-ratio:1/1){
+ #scene[data-cover]:is([data-still],[data-lost],:has(.still)){background-image:url(/portrait.webp)}
+}
+header .mark{position:relative}
+header .mark:before{content:"";position:absolute;inset:0 -8px}
+header nav a:before{content:"";position:absolute;inset:-2px -6px}
+.end p,.actions,.story{filter:drop-shadow(0 1px 5px #0009)}
+#contact .stage{background:linear-gradient(transparent 25%,#0008 64%,#0002)}
+@media(max-width:760px){
+#cover .stage{background:linear-gradient(90deg,#0009,transparent),linear-gradient(transparent 30%,#0005 52%,transparent 72%)}
+}
+@media(min-width:761px) and (max-width:1024px) and (orientation:portrait){
+.lead{width:61vw}
+.story{width:38%}
+#cover .stage{background:linear-gradient(90deg,#0006,transparent)}
+}

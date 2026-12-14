@@ -1,0 +1,2392 @@
+{
+  "26": {
+    "id": 26,
+    "master": "masters/26.jpeg",
+    "mask": 24,
+    "original": [
+      1732,
+      1564
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "670f5d662c6516bcd586c79907691e5d32756e67e47f3a8752fd105c9ff133f3",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 1,
+        "project": "Creative Portfolio",
+        "boundsPt": [
+          975.76318359375,
+          0,
+          1875.014404296875,
+          811.5
+        ],
+        "transform": [
+          899.2511596679688,
+          0,
+          0,
+          811.5,
+          975.76318359375,
+          0
+        ]
+      },
+      {
+        "page": 2,
+        "project": "Arya Kambli",
+        "boundsPt": [
+          523.0199584960938,
+          -565.6439819335938,
+          1733.83447265625,
+          642.2255859375
+        ],
+        "transform": [
+          650.7744140625,
+          620.5991821289062,
+          560.0399780273438,
+          -587.2703857421875,
+          523.0199584960938,
+          21.62640380859375
+        ]
+      },
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          -751.5908203125,
+          -770.9472045898438,
+          618.81640625,
+          576.5231323242188
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          618.81640625,
+          -20.03521728515625
+        ]
+      },
+      {
+        "page": 4,
+        "project": "Farmlicious",
+        "boundsPt": [
+          754.742431640625,
+          -559.9823608398438,
+          2125.149658203125,
+          787.4879760742188
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          2125.149658203125,
+          190.92962646484375
+        ]
+      },
+      {
+        "page": 7,
+        "project": "Merchandising",
+        "boundsPt": [
+          -490.7496337890625,
+          -423.9119873046875,
+          879.6575927734375,
+          923.558349609375
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          879.6575927734375,
+          327
+        ]
+      },
+      {
+        "page": 8,
+        "project": "Promotional Posters",
+        "boundsPt": [
+          315.55419921875,
+          227.57977294921875,
+          1685.96142578125,
+          1575.050048828125
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          1685.96142578125,
+          978.4917602539062
+        ]
+      },
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          -589.9559936523438,
+          -557.3880004882812,
+          752.0784301757812,
+          810.0575561523438
+        ],
+        "transform": [
+          581.6664428710938,
+          -842.4552001953125,
+          760.3679809570312,
+          524.9903564453125,
+          -589.9559936523438,
+          285.06719970703125
+        ]
+      },
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          -11.412109375,
+          286.6368408203125,
+          1358.9951171875,
+          1634.107177734375
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          1358.9951171875,
+          1037.548828125
+        ]
+      },
+      {
+        "page": 13,
+        "project": "Thank You",
+        "boundsPt": [
+          80.894287109375,
+          -668.5511474609375,
+          1451.301513671875,
+          678.919189453125
+        ],
+        "transform": [
+          -831.976806640625,
+          596.558349609375,
+          -538.4303588867188,
+          -750.9119873046875,
+          1451.301513671875,
+          82.36083984375
+        ]
+      }
+    ],
+    "replaceable": false,
+    "limit": "Native pixel dimensions only",
+    "alt": "PDF decoration",
+    "web": null
+  },
+  "68": {
+    "id": 68,
+    "master": "masters/68.jpeg",
+    "mask": 0,
+    "original": [
+      864,
+      750
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "29045fab534164b8ac0af2b7724c183d347305a18e3203303f2f768a933438e5",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 2,
+        "project": "Arya Kambli",
+        "boundsPt": [
+          762.7760620117188,
+          179.89956665039062,
+          1280.53759765625,
+          630.1076049804688
+        ],
+        "transform": [
+          517.7615966796875,
+          0,
+          0,
+          450.2080383300781,
+          762.7760620117188,
+          179.89956665039062
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Arya Kambli on a rooftop at night",
+    "web": "/art/68.jpg",
+    "display": [
+      480,
+      864
+    ],
+    "exhibition": {
+      "chapter": "about",
+      "sequence": 1,
+      "thumbnail": "/art/68-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "77": {
+    "id": 77,
+    "master": "masters/77.jpeg",
+    "mask": 0,
+    "original": [
+      439,
+      435
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "4326b670767c06b7b76922019d3d820571ce7cf0cb6529ff17b8fa2012bb7f38",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          221.81451416015625,
+          35.52061462402344,
+          432.52276611328125,
+          244.44688415527344
+        ],
+        "transform": [
+          210.70823669433594,
+          0,
+          0,
+          208.92626953125,
+          221.81451416015625,
+          35.52061462402344
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "BakBak circular noodle logo",
+    "web": "/art/77.jpg",
+    "display": [
+      439,
+      439
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 2,
+      "thumbnail": "/art/77-sm.webp",
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "/art/77-detail.webp",
+      "sha256": "547f5fc52ae742e429962f2b63178b96ee6cdfed96437aa28d71fb3afa6cdc10",
+      "dimensions": [
+        439,
+        435
+      ],
+      "pixelsChanged": 12391,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    }
+  },
+  "82": {
+    "id": 82,
+    "master": "masters/82.jpeg",
+    "mask": 0,
+    "original": [
+      912,
+      487
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "b538a3b36650067558c9a9f30b2f73dc039cd4d61cc16035dbc01113c51f3f84",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          786.4074096679688,
+          435.5159606933594,
+          1358.9022216796875,
+          740.5103759765625
+        ],
+        "transform": [
+          572.4948120117188,
+          0,
+          0,
+          304.9944152832031,
+          786.4074096679688,
+          435.5159606933594
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "BakBak cup on a wooden table",
+    "web": "/art/82.jpg",
+    "display": [
+      480,
+      912
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 6,
+      "thumbnail": "/art/82-sm.webp",
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "/art/82-detail.webp",
+      "sha256": "113be17472572a04593ec3dc497534d222a86a608590f01c76ec6a056fe036cf",
+      "dimensions": [
+        912,
+        487
+      ],
+      "pixelsChanged": 28384,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    }
+  },
+  "87": {
+    "id": 87,
+    "master": "masters/87.jpeg",
+    "mask": 0,
+    "original": [
+      1193,
+      424
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "ad1d853251d99913244a7d8bc254cbd3eba378b2761b1c4661dc80f4b391da62",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          786.5198364257812,
+          218.7909698486328,
+          1359.12353515625,
+          422.13336181640625
+        ],
+        "transform": [
+          572.603759765625,
+          0,
+          0,
+          203.34239196777344,
+          786.5198364257812,
+          218.7909698486328
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Red and gold packaging spread",
+    "web": "/art/87-detail.webp",
+    "display": [
+      480,
+      1193
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 5,
+      "thumbnail": null,
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "/art/87-detail.webp",
+      "sha256": "5386c77b6ad97915559ff4328625791439a9884930916c74579b9cb68359c883",
+      "dimensions": [
+        1193,
+        424
+      ],
+      "pixelsChanged": 85592,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    }
+  },
+  "100": {
+    "id": 100,
+    "master": "masters/100.jpeg",
+    "mask": 0,
+    "original": [
+      648,
+      595
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "625784ce3e316ef3fba5a7c2663ed99bb1f1c8a222f70b89904b55ec313bbe1a",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          403.005615234375,
+          304.7140197753906,
+          714.1080322265625,
+          590.3648071289062
+        ],
+        "transform": [
+          311.1023864746094,
+          0,
+          0,
+          285.6507873535156,
+          403.005615234375,
+          304.7140197753906
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Noodle cup against yellow",
+    "web": "/art/100-detail.webp",
+    "display": [
+      480,
+      648
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 4,
+      "thumbnail": null,
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "/art/100-detail.webp",
+      "sha256": "bfe06623a9bf6038d1e9542abc09a6b9c2d3fbbed9efea10b7f37927a56e0d9e",
+      "dimensions": [
+        648,
+        595
+      ],
+      "pixelsChanged": 21100,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    }
+  },
+  "104": {
+    "id": 104,
+    "master": "masters/104.jpeg",
+    "mask": 0,
+    "original": [
+      454,
+      685
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "c0aea550b6e671e3c3c061320be98ffec1712b99014126fb0ab90dce745724ba",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          120.65579223632812,
+          256.6566467285156,
+          339.47314453125,
+          587.791748046875
+        ],
+        "transform": [
+          218.81735229492188,
+          0,
+          0,
+          331.1351013183594,
+          120.65579223632812,
+          256.6566467285156
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Noodle Party pamphlet",
+    "web": "/art/104-print.webp",
+    "display": [
+      454,
+      454
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 1,
+      "thumbnail": null,
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "masters/104-detail.webp",
+      "sha256": "2e2fd1eeed77b4caeb31315c16f86eff94485bd492cf7651773d3bea44b21f96",
+      "dimensions": [
+        454,
+        685
+      ],
+      "pixelsChanged": 20291,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    },
+    "displayCopy": {
+      "web": "/art/104-print.webp",
+      "source": "masters/104-detail.webp",
+      "dimensions": [
+        908,
+        1370
+      ],
+      "sha256": "c11a2f02a2dd4f9725c19e0153e44c9fd2c1b75f671e1939875e26a0b6b28944",
+      "method": "Bounded Lanczos-3 at 2x, lossless WebP. Native information remains limited to the original 454 × 685 pixels."
+    }
+  },
+  "109": {
+    "id": 109,
+    "master": "masters/109.jpeg",
+    "mask": 0,
+    "original": [
+      432,
+      428
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "3dd3c853d175b80f728c5866154829c3526c7a67e08de2f0965da67d461dbed0",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 3,
+        "project": "BakBak Noodles",
+        "boundsPt": [
+          452.2475280761719,
+          80.55442810058594,
+          662.9557495117188,
+          289.4729309082031
+        ],
+        "transform": [
+          210.70823669433594,
+          0,
+          0,
+          208.9185028076172,
+          452.2475280761719,
+          80.55442810058594
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "BakBak logo on red",
+    "web": "/art/109-detail.webp",
+    "display": [
+      432,
+      432
+    ],
+    "exhibition": {
+      "chapter": "bakbak",
+      "sequence": 3,
+      "thumbnail": null,
+      "nativeInspection": false
+    },
+    "restored": {
+      "web": "/art/109-detail.webp",
+      "sha256": "ce52bb7942b343cef76c59445d9da39237d178dd28b953f35f104b3bc505c291",
+      "dimensions": [
+        432,
+        428
+      ],
+      "pixelsChanged": 7099,
+      "method": "Native size, luminance edge correction capped at six levels and limited by adjacent colors. Lossless WebP."
+    }
+  },
+  "123": {
+    "id": 123,
+    "master": "masters/123.jpeg",
+    "mask": 0,
+    "original": [
+      792,
+      1000
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "898ee26ba8b1236e56cd677ab834f89dac16a068fee21e39427778d39d5449ac",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 4,
+        "project": "Farmlicious",
+        "boundsPt": [
+          412.7655944824219,
+          168.53277587890625,
+          856.3101196289062,
+          728.9951782226562
+        ],
+        "transform": [
+          443.5445251464844,
+          0,
+          0,
+          560.46240234375,
+          412.7655944824219,
+          168.53277587890625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Super fresh blueberry drink with ice",
+    "web": "/art/123.jpg",
+    "display": [
+      480,
+      792
+    ],
+    "exhibition": {
+      "chapter": "farmlicious",
+      "sequence": 1,
+      "thumbnail": "/art/123-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "127": {
+    "id": 127,
+    "master": "masters/127.jpeg",
+    "mask": 0,
+    "original": [
+      668,
+      844
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "49187b14e201d5183f8cef37f4694bb7477750c12a58544e788a8cd8a31dafc0",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 4,
+        "project": "Farmlicious",
+        "boundsPt": [
+          1089.1959228515625,
+          236.25601196289062,
+          1409.960693359375,
+          641.5751953125
+        ],
+        "transform": [
+          320.7647399902344,
+          0,
+          0,
+          405.3191833496094,
+          1089.1959228515625,
+          236.25601196289062
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Blueberry fruit campaign",
+    "web": "/art/127.jpg",
+    "display": [
+      480,
+      668
+    ],
+    "exhibition": {
+      "chapter": "farmlicious",
+      "sequence": 4,
+      "thumbnail": "/art/127-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "131": {
+    "id": 131,
+    "master": "masters/131.jpeg",
+    "mask": 0,
+    "original": [
+      686,
+      866
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "64b23d8f2d3addf3ecf0b57b576c80ad5701c300fb6fdbc1bfbec6a765a7b51b",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 4,
+        "project": "Farmlicious",
+        "boundsPt": [
+          68.15885162353516,
+          236.6231689453125,
+          397.5549621582031,
+          652.087158203125
+        ],
+        "transform": [
+          329.3961181640625,
+          0,
+          0,
+          415.4639892578125,
+          68.15885162353516,
+          236.6231689453125
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Blueberry drink can",
+    "web": "/art/131.jpg",
+    "display": [
+      480,
+      686
+    ],
+    "exhibition": {
+      "chapter": "farmlicious",
+      "sequence": 2,
+      "thumbnail": "/art/131-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "135": {
+    "id": 135,
+    "master": "masters/135.jpeg",
+    "mask": 0,
+    "original": [
+      375,
+      844
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "7e9ef6cdaddf03701f36223b5631deb4ce0abb8b63233b1e41dbcbf422881599",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 4,
+        "project": "Farmlicious",
+        "boundsPt": [
+          871.8795166015625,
+          247.66983032226562,
+          1052.0966796875,
+          652.6590576171875
+        ],
+        "transform": [
+          180.2172088623047,
+          0,
+          0,
+          404.9892272949219,
+          871.8795166015625,
+          247.66983032226562
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Vertical blueberry drink poster",
+    "web": "/art/135.jpg",
+    "display": [
+      375,
+      375
+    ],
+    "exhibition": {
+      "chapter": "farmlicious",
+      "sequence": 3,
+      "thumbnail": null,
+      "nativeInspection": false
+    }
+  },
+  "143": {
+    "id": 143,
+    "master": "masters/143.jpeg",
+    "mask": 141,
+    "original": [
+      2021,
+      1825
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "359d588a82683705d55f7a0d0f6fef3a19fce389f003008441315a9777510d5a",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          -831.069580078125,
+          -582.3071899414062,
+          345.510498046875,
+          488.8188171386719
+        ],
+        "transform": [
+          -1132.9703369140625,
+          48.30599594116211,
+          -43.60968017578125,
+          -1022.8200073242188,
+          345.510498046875,
+          440.5128173828125
+        ]
+      },
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          1238.11181640625,
+          -275.172119140625,
+          2520.86376953125,
+          1085.4766845703125
+        ],
+        "transform": [
+          -294.0096130371094,
+          -1095.2232666015625,
+          988.7423095703125,
+          -265.4255676269531,
+          1532.1214599609375,
+          1085.4766845703125
+        ]
+      },
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          -1075.8409423828125,
+          151.168701171875,
+          206.91094970703125,
+          1511.8175048828125
+        ],
+        "transform": [
+          -294.0096130371094,
+          -1095.2232666015625,
+          988.7423095703125,
+          -265.4255676269531,
+          -781.8313598632812,
+          1511.8175048828125
+        ]
+      },
+      {
+        "page": 10,
+        "project": "Digital Art",
+        "boundsPt": [
+          625.0126953125,
+          331.28399658203125,
+          1801.5927734375,
+          1402.4100341796875
+        ],
+        "transform": [
+          -1132.9703369140625,
+          48.30599594116211,
+          -43.60968017578125,
+          -1022.8200073242188,
+          1801.5927734375,
+          1354.10400390625
+        ]
+      },
+      {
+        "page": 11,
+        "project": "Movie Poster Designs",
+        "boundsPt": [
+          -877.5587768554688,
+          -543.4535522460938,
+          622.8275756835938,
+          919.7808227539062
+        ],
+        "transform": [
+          -969.832763671875,
+          587.6903686523438,
+          -530.5535888671875,
+          -875.5440063476562,
+          622.8275756835938,
+          332.0904541015625
+        ]
+      }
+    ],
+    "replaceable": false,
+    "limit": "Native pixel dimensions only",
+    "alt": "PDF decoration",
+    "web": null
+  },
+  "146": {
+    "id": 146,
+    "master": "masters/146.jpeg",
+    "mask": 0,
+    "original": [
+      847,
+      255
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "c3fb09cdd7b4c1b06b1a3e34df81a7c7bcc43c9fd82c20a67e582480966cc940",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          516.8280029296875,
+          237.69479370117188,
+          923.3280029296875,
+          359.9447937011719
+        ],
+        "transform": [
+          406.5,
+          0,
+          0,
+          122.25,
+          516.8280029296875,
+          237.69479370117188
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Indian Mythology Starter banner",
+    "web": "/art/146.jpg",
+    "display": [
+      480,
+      847
+    ],
+    "exhibition": {
+      "chapter": "mythology",
+      "sequence": 2,
+      "thumbnail": "/art/146-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "148": {
+    "id": 148,
+    "master": "masters/148.jpeg",
+    "mask": 0,
+    "original": [
+      830,
+      512
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "339453bfd50988dce9f3be661c51c009794fd160d1be821f124e4047f9d87cc4",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          961.0799560546875,
+          175.62240600585938,
+          1359.3287353515625,
+          421.6224060058594
+        ],
+        "transform": [
+          398.248779296875,
+          0,
+          0,
+          246,
+          961.0799560546875,
+          175.62240600585938
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Start exploring Indian mythology",
+    "web": "/art/148.jpg",
+    "display": [
+      480,
+      830
+    ],
+    "exhibition": {
+      "chapter": "mythology",
+      "sequence": 1,
+      "thumbnail": "/art/148-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "150": {
+    "id": 150,
+    "master": "masters/150.jpeg",
+    "mask": 0,
+    "original": [
+      808,
+      500
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "4979b3ffa6b9ec19dadc5bb385d1ff25890b43823957a504508b471c3cac510b",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          90.50639343261719,
+          175.62240600585938,
+          478.257568359375,
+          415.6224060058594
+        ],
+        "transform": [
+          387.7511901855469,
+          0,
+          0,
+          240,
+          90.50639343261719,
+          175.62240600585938
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Stories that shape our culture",
+    "web": "/art/150.jpg",
+    "display": [
+      480,
+      808
+    ],
+    "exhibition": {
+      "chapter": "mythology",
+      "sequence": 3,
+      "thumbnail": "/art/150-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "152": {
+    "id": 152,
+    "master": "masters/152.jpeg",
+    "mask": 0,
+    "original": [
+      808,
+      500
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "4282fc0275908194f7ee74fc902176a65f089da9b7d519e5bef9c4eafd4ff628",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          90.50639343261719,
+          437.76959228515625,
+          478.257568359375,
+          677.7695922851562
+        ],
+        "transform": [
+          387.7511901855469,
+          0,
+          0,
+          240,
+          90.50639343261719,
+          437.76959228515625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Perfect first step into mythology",
+    "web": "/art/152.jpg",
+    "display": [
+      480,
+      808
+    ],
+    "exhibition": {
+      "chapter": "mythology",
+      "sequence": 4,
+      "thumbnail": "/art/152-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "154": {
+    "id": 154,
+    "master": "masters/154.jpeg",
+    "mask": 0,
+    "original": [
+      808,
+      500
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "ffe5eb34792bad36dd9227feee7bfa5fa2318ff630d74a6770bf6fcf883138ba",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 5,
+        "project": "An E-Commerce and Marketing Asset Design",
+        "boundsPt": [
+          961.0799560546875,
+          437.76959228515625,
+          1348.8311767578125,
+          677.7695922851562
+        ],
+        "transform": [
+          387.7511901855469,
+          0,
+          0,
+          240,
+          961.0799560546875,
+          437.76959228515625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "From Amar Chitra Katha",
+    "web": "/art/154.jpg",
+    "display": [
+      480,
+      808
+    ],
+    "exhibition": {
+      "chapter": "mythology",
+      "sequence": 5,
+      "thumbnail": "/art/154-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "167": {
+    "id": 167,
+    "master": "masters/167.jpeg",
+    "mask": 0,
+    "original": [
+      1250,
+      375
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "cc9e25494f62ce56532b72852a821496658c112a1187328d1aa6106dccb42ad1",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          164.53271484375,
+          21.66864013671875,
+          821.53271484375,
+          218.91864013671875
+        ],
+        "transform": [
+          657,
+          0,
+          0,
+          197.25,
+          164.53271484375,
+          21.66864013671875
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Moral Stories collection banner",
+    "web": "/art/167.jpg",
+    "display": [
+      480,
+      1250
+    ],
+    "exhibition": {
+      "chapter": "moral-stories",
+      "sequence": 2,
+      "thumbnail": "/art/167-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "169": {
+    "id": 169,
+    "master": "masters/169.jpeg",
+    "mask": 0,
+    "original": [
+      797,
+      494
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "636b4ccda8d8cb888953b17c0fd743ac7bd9cf8e3c56a7a98785fd06a565b19e",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          48.39384078979492,
+          246.14877319335938,
+          430.8938293457031,
+          483.1487731933594
+        ],
+        "transform": [
+          382.5,
+          0,
+          0,
+          237,
+          48.39384078979492,
+          246.14877319335938
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Illustrated Moral Stories box set",
+    "web": "/art/169.jpg",
+    "display": [
+      480,
+      797
+    ],
+    "exhibition": {
+      "chapter": "moral-stories",
+      "sequence": 1,
+      "thumbnail": "/art/169-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "171": {
+    "id": 171,
+    "master": "masters/171.jpeg",
+    "mask": 0,
+    "original": [
+      798,
+      494
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "a6d03d7d76c5e0f1ee1c8b0f63e2b22e75a993cb4cee179814c1159253c8cfed",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          483.7391662597656,
+          248.39999389648438,
+          866.9903564453125,
+          485.3999938964844
+        ],
+        "transform": [
+          383.2511901855469,
+          0,
+          0,
+          237,
+          483.7391662597656,
+          248.39999389648438
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Moral Stories book collection and packaging",
+    "web": "/art/171.jpg",
+    "display": [
+      480,
+      798
+    ],
+    "exhibition": {
+      "chapter": "moral-stories",
+      "sequence": 3,
+      "thumbnail": "/art/171-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "173": {
+    "id": 173,
+    "master": "masters/173.jpeg",
+    "mask": 0,
+    "original": [
+      797,
+      494
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "533f4572f740c728c7f01023a785ab0e2436e7dcce111feb316f8078f1135c02",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          918.7703857421875,
+          249.89999389648438,
+          1301.2703857421875,
+          486.8999938964844
+        ],
+        "transform": [
+          382.5,
+          0,
+          0,
+          237,
+          918.7703857421875,
+          249.89999389648438
+        ]
+      },
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          81,
+          506.0855712890625,
+          463.5,
+          743.0855712890625
+        ],
+        "transform": [
+          382.5,
+          0,
+          0,
+          237,
+          81,
+          506.0855712890625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Moral Stories story guide",
+    "web": "/art/173.jpg",
+    "display": [
+      480,
+      797
+    ],
+    "exhibition": {
+      "chapter": "moral-stories",
+      "sequence": 4,
+      "thumbnail": "/art/173-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "175": {
+    "id": 175,
+    "master": "masters/175.jpeg",
+    "mask": 0,
+    "original": [
+      797,
+      494
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "71a35a48f9f11b2b54a2bacf49a7f2ce27691f515eb4fbd0d8a3c0c9a9c33fd9",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 6,
+        "project": "Moral Stories Collection",
+        "boundsPt": [
+          492.9840087890625,
+          507.5855712890625,
+          875.4840087890625,
+          744.5855712890625
+        ],
+        "transform": [
+          382.5,
+          0,
+          0,
+          237,
+          492.9840087890625,
+          507.5855712890625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Moral Stories box and books",
+    "web": "/art/175.jpg",
+    "display": [
+      480,
+      797
+    ],
+    "exhibition": {
+      "chapter": "moral-stories",
+      "sequence": 5,
+      "thumbnail": "/art/175-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "182": {
+    "id": 182,
+    "master": "masters/182.jpeg",
+    "mask": 0,
+    "original": [
+      866,
+      695
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "5fd126f543d73b75b7e7b86a8dacf8c18173cf1748248e979ec09546a752eb42",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 7,
+        "project": "Merchandising",
+        "boundsPt": [
+          49.18915557861328,
+          185.92547607421875,
+          584.9036254882812,
+          615.6796875
+        ],
+        "transform": [
+          535.7144775390625,
+          0,
+          0,
+          429.75421142578125,
+          49.18915557861328,
+          185.92547607421875
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Lana Del Rey graphic sweatshirt",
+    "web": "/art/182.jpg",
+    "display": [
+      480,
+      866
+    ],
+    "exhibition": {
+      "chapter": "merchandise",
+      "sequence": 1,
+      "thumbnail": "/art/182-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "186": {
+    "id": 186,
+    "master": "masters/186.jpeg",
+    "mask": 0,
+    "original": [
+      1286,
+      723
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "af32b23bcaa830b2634499adfb9cfdbeb28748d2b35ac4a26908309f78a84174",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 7,
+        "project": "Merchandising",
+        "boundsPt": [
+          387.03118896484375,
+          169.77117919921875,
+          1004.2823486328125,
+          517.0199584960938
+        ],
+        "transform": [
+          617.2511596679688,
+          0,
+          0,
+          347.248779296875,
+          387.03118896484375,
+          169.77117919921875
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Operation: True Love ticket keychains",
+    "web": "/art/186.jpg",
+    "display": [
+      480,
+      1286
+    ],
+    "exhibition": {
+      "chapter": "merchandise",
+      "sequence": 3,
+      "thumbnail": "/art/186-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "189": {
+    "id": 189,
+    "master": "masters/189.jpeg",
+    "mask": 0,
+    "original": [
+      648,
+      783
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "6f3837a99da931da46a29b411c3f31306a232dec666b6636009a920d1f4dc134",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 7,
+        "project": "Merchandising",
+        "boundsPt": [
+          935.3558349609375,
+          140.29107666015625,
+          1326.6566162109375,
+          613.80322265625
+        ],
+        "transform": [
+          391.3008117675781,
+          0,
+          0,
+          473.51214599609375,
+          935.3558349609375,
+          140.29107666015625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Billie Eilish editorial print",
+    "web": "/art/189.jpg",
+    "display": [
+      480,
+      648
+    ],
+    "exhibition": {
+      "chapter": "merchandise",
+      "sequence": 2,
+      "thumbnail": "/art/189-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "202": {
+    "id": 202,
+    "master": "masters/202.jpeg",
+    "mask": 0,
+    "original": [
+      798,
+      1000
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "0c3d19ae9e74d84a7b7cb81244c24ec480a5bfcdb423d298fa079e90d95f6433",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 8,
+        "project": "Promotional Posters",
+        "boundsPt": [
+          970.8302001953125,
+          203.66400146484375,
+          1407.2802734375,
+          750.17041015625
+        ],
+        "transform": [
+          436.4501037597656,
+          0,
+          0,
+          546.5064086914062,
+          970.8302001953125,
+          203.66400146484375
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Orange cheesecake promotion",
+    "web": "/art/202.jpg",
+    "display": [
+      480,
+      798
+    ],
+    "exhibition": {
+      "chapter": "promotional",
+      "sequence": 2,
+      "thumbnail": "/art/202-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "206": {
+    "id": 206,
+    "master": "masters/206.jpeg",
+    "mask": 0,
+    "original": [
+      860,
+      1216
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "ccc840998c76f86f0ec0e931274031dcf8afcfe4755b03c1419a1b20f1f85e69",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 8,
+        "project": "Promotional Posters",
+        "boundsPt": [
+          53.543609619140625,
+          166.96734619140625,
+          466.51397705078125,
+          750.579345703125
+        ],
+        "transform": [
+          412.9703674316406,
+          0,
+          0,
+          583.6119995117188,
+          53.543609619140625,
+          166.96734619140625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Oreo cheesecake promotion",
+    "web": "/art/206.jpg",
+    "display": [
+      480,
+      860
+    ],
+    "exhibition": {
+      "chapter": "promotional",
+      "sequence": 1,
+      "thumbnail": "/art/206-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "210": {
+    "id": 210,
+    "master": "masters/210.jpeg",
+    "mask": 0,
+    "original": [
+      984,
+      1156
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "62972d71efbb77ddf1739b57499b0d0244afff462dd07bae54a63314aaf117aa",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 8,
+        "project": "Promotional Posters",
+        "boundsPt": [
+          482.50079345703125,
+          195.295166015625,
+          955.0007934570312,
+          750.295166015625
+        ],
+        "transform": [
+          472.5,
+          0,
+          0,
+          555,
+          482.50079345703125,
+          195.295166015625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Nothing Make Room for Color poster",
+    "web": "/art/210.jpg",
+    "display": [
+      480,
+      984
+    ],
+    "exhibition": {
+      "chapter": "promotional",
+      "sequence": 3,
+      "thumbnail": "/art/210-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "225": {
+    "id": 225,
+    "master": "masters/225.jpeg",
+    "mask": 0,
+    "original": [
+      642,
+      688
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "410f17573cd8143c017a5289ee8ef3b35e993162e89ec333fcd0efaf9a9be1c7",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          53.21915054321289,
+          59.58477783203125,
+          361.161376953125,
+          390.0599670410156
+        ],
+        "transform": [
+          307.9422302246094,
+          0,
+          0,
+          330.4751892089844,
+          53.21915054321289,
+          59.58477783203125
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Porsche in black and white",
+    "web": "/art/225.jpg",
+    "display": [
+      480,
+      642
+    ],
+    "exhibition": {
+      "chapter": "posters",
+      "sequence": 1,
+      "thumbnail": "/art/225-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "229": {
+    "id": 229,
+    "master": "masters/229.jpeg",
+    "mask": 0,
+    "original": [
+      648,
+      809
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "a36c8edc23fa398ef07792951fb8ad33bc46fa6c10c9bea4d4b65a43cded87ba",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          388.7754821777344,
+          160.20974731445312,
+          724.1490478515625,
+          578.9096069335938
+        ],
+        "transform": [
+          335.37359619140625,
+          0,
+          0,
+          418.6998596191406,
+          388.7754821777344,
+          160.20974731445312
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Billie Eilish layered typography",
+    "web": "/art/229.jpg",
+    "display": [
+      480,
+      648
+    ],
+    "exhibition": {
+      "chapter": "posters",
+      "sequence": 3,
+      "thumbnail": "/art/229-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "234": {
+    "id": 234,
+    "master": "masters/234.jpeg",
+    "mask": 0,
+    "original": [
+      648,
+      809
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "4447d5d1e881b094edc39e6835714bef74c229b4d5b9256f6cce0c86ef97d97c",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          1076.6475830078125,
+          160.20974731445312,
+          1412.021240234375,
+          578.9096069335938
+        ],
+        "transform": [
+          335.37359619140625,
+          0,
+          0,
+          418.6998596191406,
+          1076.6475830078125,
+          160.20974731445312
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Lana Del Rey monochrome poster",
+    "web": "/art/234.jpg",
+    "display": [
+      480,
+      648
+    ],
+    "exhibition": {
+      "chapter": "posters",
+      "sequence": 5,
+      "thumbnail": "/art/234-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "238": {
+    "id": 238,
+    "master": "masters/238.jpeg",
+    "mask": 0,
+    "original": [
+      661,
+      660
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "61c09dc5c39c8cb22bdafb49c4ec066aa8b1f851aee0fa0869e5e7e47158ff92",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          53.3901252746582,
+          412.4196472167969,
+          370.80084228515625,
+          729.0358276367188
+        ],
+        "transform": [
+          317.41070556640625,
+          0,
+          0,
+          316.6161804199219,
+          53.3901252746582,
+          412.4196472167969
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Bruno portrait in gold and black",
+    "web": "/art/238.jpg",
+    "display": [
+      480,
+      661
+    ],
+    "exhibition": {
+      "chapter": "posters",
+      "sequence": 2,
+      "thumbnail": "/art/238-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "242": {
+    "id": 242,
+    "master": "masters/242.jpeg",
+    "mask": 0,
+    "original": [
+      659,
+      824
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "2f8a92bc90778e844beba9d161165f5f4e7710393cfa461c13a3e9825e99cb88",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 9,
+        "project": "Poster Designs",
+        "boundsPt": [
+          742.1500244140625,
+          296.419189453125,
+          1058.6475830078125,
+          692.0399780273438
+        ],
+        "transform": [
+          316.4975891113281,
+          0,
+          0,
+          395.62078857421875,
+          742.1500244140625,
+          296.419189453125
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Close-up eye and portrait collage",
+    "web": "/art/242.jpg",
+    "display": [
+      480,
+      659
+    ],
+    "exhibition": {
+      "chapter": "posters",
+      "sequence": 4,
+      "thumbnail": "/art/242-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "247": {
+    "id": 247,
+    "master": "masters/247.jpeg",
+    "mask": 0,
+    "original": [
+      798,
+      1000
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "fe662af7cf06fe65174b56d0f1b24bc081d854663dbcfc454f8670abd2a2c42c",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 10,
+        "project": "Digital Art",
+        "boundsPt": [
+          80.83332824707031,
+          154.26962280273438,
+          481.22265625,
+          655.6199951171875
+        ],
+        "transform": [
+          400.3893127441406,
+          0,
+          0,
+          501.3503723144531,
+          80.83332824707031,
+          154.26962280273438
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Dwarkadhish — Shri Krishna and Kaliya",
+    "web": "/art/247.jpg",
+    "display": [
+      480,
+      798
+    ],
+    "exhibition": {
+      "chapter": "digital-art",
+      "sequence": 1,
+      "thumbnail": "/art/247-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "251": {
+    "id": 251,
+    "master": "masters/251.jpeg",
+    "mask": 0,
+    "original": [
+      836,
+      1045
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "617e73e58b07da0b3b2304cb73ef428b7e0ce34f1b4c7b4647ceb8d6e4c4266d",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 10,
+        "project": "Digital Art",
+        "boundsPt": [
+          957.832763671875,
+          154.27194213867188,
+          1359.08154296875,
+          656.020751953125
+        ],
+        "transform": [
+          401.248779296875,
+          0,
+          0,
+          501.7488098144531,
+          957.832763671875,
+          154.27194213867188
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Vishnu reclining beneath beams of light",
+    "web": "/art/251.jpg",
+    "display": [
+      480,
+      836
+    ],
+    "exhibition": {
+      "chapter": "digital-art",
+      "sequence": 2,
+      "thumbnail": "/art/251-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "260": {
+    "id": 260,
+    "master": "masters/260.jpeg",
+    "mask": 0,
+    "original": [
+      673,
+      879
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "eebb0697e695ad14dd667fda55a9d72bb19bcb74680605c4895e6ab906e49fa3",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 11,
+        "project": "Movie Poster Designs",
+        "boundsPt": [
+          371.7761535644531,
+          168.0604248046875,
+          694.8833618164062,
+          589.90771484375
+        ],
+        "transform": [
+          323.1072082519531,
+          0,
+          0,
+          421.8472900390625,
+          371.7761535644531,
+          168.0604248046875
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Jurassic World",
+    "web": "/art/260.jpg",
+    "display": [
+      480,
+      673
+    ],
+    "exhibition": {
+      "chapter": "cinema",
+      "sequence": 2,
+      "thumbnail": "/art/260-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "264": {
+    "id": 264,
+    "master": "masters/264.jpeg",
+    "mask": 0,
+    "original": [
+      605,
+      756
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "6a4044ca373624ce1591c6a9581cf2877e425908553b7cbc45a20c83e2c4344f",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 11,
+        "project": "Movie Poster Designs",
+        "boundsPt": [
+          694.884033203125,
+          284.7431640625,
+          1029.384033203125,
+          703.2431640625
+        ],
+        "transform": [
+          334.5,
+          0,
+          0,
+          418.5,
+          694.884033203125,
+          284.7431640625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "The Conjuring",
+    "web": "/art/264.jpg",
+    "display": [
+      480,
+      605
+    ],
+    "exhibition": {
+      "chapter": "cinema",
+      "sequence": 3,
+      "thumbnail": "/art/264-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "266": {
+    "id": 266,
+    "master": "masters/266.jpeg",
+    "mask": 0,
+    "original": [
+      681,
+      966
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "fbac2778a8bac71c8f2822f144b8409da0568b0dc70938226090fce0fcfa48d5",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 11,
+        "project": "Movie Poster Designs",
+        "boundsPt": [
+          1029.4752197265625,
+          147.32159423828125,
+          1356.4752197265625,
+          610.8215942382812
+        ],
+        "transform": [
+          327,
+          0,
+          0,
+          463.5,
+          1029.4752197265625,
+          147.32159423828125
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Loki",
+    "web": "/art/266.jpg",
+    "display": [
+      480,
+      681
+    ],
+    "exhibition": {
+      "chapter": "cinema",
+      "sequence": 4,
+      "thumbnail": "/art/266-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "268": {
+    "id": 268,
+    "master": "masters/268.jpeg",
+    "mask": 0,
+    "original": [
+      616,
+      872
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "f50314d8aa382118587b186edbb83a13242809652772f2c779edd17cde6cccab",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 11,
+        "project": "Movie Poster Designs",
+        "boundsPt": [
+          76.22112274169922,
+          284.7431640625,
+          371.72113037109375,
+          703.2431640625
+        ],
+        "transform": [
+          295.5,
+          0,
+          0,
+          418.5,
+          76.22112274169922,
+          284.7431640625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Operation: True Love",
+    "web": "/art/268.jpg",
+    "display": [
+      480,
+      616
+    ],
+    "exhibition": {
+      "chapter": "cinema",
+      "sequence": 1,
+      "thumbnail": "/art/268-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "275": {
+    "id": 275,
+    "master": "masters/275.jpeg",
+    "mask": 0,
+    "original": [
+      658,
+      856
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "8c9d85808b639e8957ee10d1bd3412844f81464926b40b6d401f2f6b834cc54e",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          62.85768127441406,
+          167.0592041015625,
+          461.10888671875,
+          685.3103637695312
+        ],
+        "transform": [
+          398.2511901855469,
+          0,
+          0,
+          518.2511596679688,
+          62.85768127441406,
+          167.0592041015625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Archer in motion",
+    "web": "/art/275.jpg",
+    "display": [
+      480,
+      658
+    ],
+    "exhibition": {
+      "chapter": "sketches",
+      "sequence": 1,
+      "thumbnail": "/art/275-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "277": {
+    "id": 277,
+    "master": "masters/277.jpeg",
+    "mask": 0,
+    "original": [
+      632,
+      629
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "80e5adeab290dffc240d184cd8e5c33757485ee2af2911fe296ffcf8304d9b48",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          491.7744140625,
+          132.93121337890625,
+          856.2744140625,
+          495.17999267578125
+        ],
+        "transform": [
+          364.5,
+          0,
+          0,
+          362.248779296875,
+          491.7744140625,
+          132.93121337890625
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Smiling character portrait",
+    "web": "/art/277.jpg",
+    "display": [
+      480,
+      632
+    ],
+    "exhibition": {
+      "chapter": "sketches",
+      "sequence": 2,
+      "thumbnail": "/art/277-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "279": {
+    "id": 279,
+    "master": "masters/279.jpeg",
+    "mask": 0,
+    "original": [
+      599,
+      725
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "dc56cbc0a73210f3bc0ce5a67f6ccc5ba1a3a165127367b158030918f802efac",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          902.3424072265625,
+          132.93115234375,
+          1206.8424072265625,
+          501.93115234375
+        ],
+        "transform": [
+          304.5,
+          0,
+          0,
+          369,
+          902.3424072265625,
+          132.93115234375
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Spiky-haired figure",
+    "web": "/art/279.jpg",
+    "display": [
+      480,
+      599
+    ],
+    "exhibition": {
+      "chapter": "sketches",
+      "sequence": 3,
+      "thumbnail": "/art/279-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "281": {
+    "id": 281,
+    "master": "masters/281.jpeg",
+    "mask": 0,
+    "original": [
+      920,
+      762
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "9357922f802cdff0560dd3e1c14925c9fb9afb5292e0ecbb6a64ed4dc0823658",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          528.4591674804688,
+          404.9448547363281,
+          988.2457275390625,
+          785.9447631835938
+        ],
+        "transform": [
+          459.78656005859375,
+          0,
+          0,
+          380.9999084472656,
+          528.4591674804688,
+          404.9448547363281
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Horned character portrait",
+    "web": "/art/281.jpg",
+    "display": [
+      480,
+      920
+    ],
+    "exhibition": {
+      "chapter": "sketches",
+      "sequence": 4,
+      "thumbnail": "/art/281-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "283": {
+    "id": 283,
+    "master": "masters/283.jpeg",
+    "mask": 0,
+    "original": [
+      568,
+      831
+    ],
+    "profile": "ICCBased(RGB,Google/Skia/7C5FA2151397474A0486BBCC83733D59)",
+    "sha256": "d646f0e2efaf37b7315c4f3bb80c5f5e697454417369a7dc197c212dfaff9285",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 12,
+        "project": "Character Sketches",
+        "boundsPt": [
+          1054.63671875,
+          300.5917053222656,
+          1386.3759765625,
+          785.9720458984375
+        ],
+        "transform": [
+          331.7392883300781,
+          0,
+          0,
+          485.3803405761719,
+          1054.63671875,
+          300.5917053222656
+        ]
+      }
+    ],
+    "replaceable": true,
+    "limit": "Native pixel dimensions only",
+    "alt": "Armored figure with sword",
+    "web": "/art/283.jpg",
+    "display": [
+      480,
+      568
+    ],
+    "exhibition": {
+      "chapter": "sketches",
+      "sequence": 5,
+      "thumbnail": "/art/283-sm.webp",
+      "nativeInspection": false
+    }
+  },
+  "298": {
+    "id": 298,
+    "master": "masters/298.png",
+    "mask": 296,
+    "original": [
+      1,
+      1
+    ],
+    "profile": "DeviceRGB",
+    "sha256": "551ebc22b850e0195863d906d83032b0989051e4529f76a1e86a6abf9d55b002",
+    "method": "PyMuPDF extract_image",
+    "placements": [
+      {
+        "page": 13,
+        "project": "Thank You",
+        "boundsPt": [
+          228.239990234375,
+          229.67996215820312,
+          1208.8798828125,
+          583.199951171875
+        ],
+        "transform": [
+          980.6399536132812,
+          0,
+          0,
+          353.5199890136719,
+          228.239990234375,
+          229.67996215820312
+        ]
+      }
+    ],
+    "replaceable": false,
+    "limit": "Native pixel dimensions only",
+    "alt": "PDF decoration",
+    "web": null
+  }
+}

@@ -1,0 +1,184 @@
+[
+  {
+    "width": 1440,
+    "id": "cover",
+    "geometry": true,
+    "channelsChanged": 153,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "about",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "bakbak",
+    "geometry": true,
+    "channelsChanged": 15,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "farmlicious",
+    "geometry": true,
+    "channelsChanged": 2287,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "mythology",
+    "geometry": true,
+    "channelsChanged": 30,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "moral-stories",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "merchandise",
+    "geometry": true,
+    "channelsChanged": 114,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "promotional",
+    "geometry": true,
+    "channelsChanged": 8321,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "posters",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "digital-art",
+    "geometry": true,
+    "channelsChanged": 3661,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "cinema",
+    "geometry": true,
+    "channelsChanged": 5107,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "sketches",
+    "geometry": true,
+    "channelsChanged": 12,
+    "total": 3888000
+  },
+  {
+    "width": 1440,
+    "id": "contact",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 3888000
+  },
+  {
+    "width": 390,
+    "id": "cover",
+    "geometry": true,
+    "channelsChanged": 114,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "about",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "bakbak",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "farmlicious",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "mythology",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "moral-stories",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "merchandise",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "promotional",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "posters",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "digital-art",
+    "geometry": true,
+    "channelsChanged": 1391,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "cinema",
+    "geometry": true,
+    "channelsChanged": 1633,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "sketches",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  },
+  {
+    "width": 390,
+    "id": "contact",
+    "geometry": true,
+    "channelsChanged": 0,
+    "total": 987480
+  }
+]

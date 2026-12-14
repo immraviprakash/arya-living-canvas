@@ -1,0 +1,9 @@
+node_modules/
+.next/
+preview/
+docs/screens/
+Arya-Portfolio-V3.0.html
+.env*
+*.tsbuildinfo
+
+!.env.example

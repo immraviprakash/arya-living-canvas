@@ -1,0 +1,252 @@
+[
+  {
+    "master": "masters/100.jpeg",
+    "stored": "masters/100.jpeg",
+    "sha256": "625784ce3e316ef3fba5a7c2663ed99bb1f1c8a222f70b89904b55ec313bbe1a"
+  },
+  {
+    "master": "masters/104-detail.webp",
+    "stored": "masters/104-detail.webp",
+    "sha256": "2e2fd1eeed77b4caeb31315c16f86eff94485bd492cf7651773d3bea44b21f96"
+  },
+  {
+    "master": "masters/104.jpeg",
+    "stored": "masters/104.jpeg",
+    "sha256": "c0aea550b6e671e3c3c061320be98ffec1712b99014126fb0ab90dce745724ba"
+  },
+  {
+    "master": "masters/109.jpeg",
+    "stored": "masters/109.jpeg",
+    "sha256": "3dd3c853d175b80f728c5866154829c3526c7a67e08de2f0965da67d461dbed0"
+  },
+  {
+    "master": "masters/123.jpeg",
+    "stored": "public/art/123.jpg",
+    "sha256": "898ee26ba8b1236e56cd677ab834f89dac16a068fee21e39427778d39d5449ac"
+  },
+  {
+    "master": "masters/127.jpeg",
+    "stored": "public/art/127.jpg",
+    "sha256": "49187b14e201d5183f8cef37f4694bb7477750c12a58544e788a8cd8a31dafc0"
+  },
+  {
+    "master": "masters/131.jpeg",
+    "stored": "public/art/131.jpg",
+    "sha256": "64b23d8f2d3addf3ecf0b57b576c80ad5701c300fb6fdbc1bfbec6a765a7b51b"
+  },
+  {
+    "master": "masters/135.jpeg",
+    "stored": "public/art/135.jpg",
+    "sha256": "7e9ef6cdaddf03701f36223b5631deb4ce0abb8b63233b1e41dbcbf422881599"
+  },
+  {
+    "master": "masters/141.png",
+    "stored": "masters/141.png",
+    "sha256": "a056d0a397caf7d503cb9d2ebb60f2b6f92235693c62fe2355cd2d9c4132b3ac"
+  },
+  {
+    "master": "masters/143.jpeg",
+    "stored": "masters/143.jpeg",
+    "sha256": "359d588a82683705d55f7a0d0f6fef3a19fce389f003008441315a9777510d5a"
+  },
+  {
+    "master": "masters/146.jpeg",
+    "stored": "public/art/146.jpg",
+    "sha256": "c3fb09cdd7b4c1b06b1a3e34df81a7c7bcc43c9fd82c20a67e582480966cc940"
+  },
+  {
+    "master": "masters/148.jpeg",
+    "stored": "public/art/148.jpg",
+    "sha256": "339453bfd50988dce9f3be661c51c009794fd160d1be821f124e4047f9d87cc4"
+  },
+  {
+    "master": "masters/150.jpeg",
+    "stored": "public/art/150.jpg",
+    "sha256": "4979b3ffa6b9ec19dadc5bb385d1ff25890b43823957a504508b471c3cac510b"
+  },
+  {
+    "master": "masters/152.jpeg",
+    "stored": "public/art/152.jpg",
+    "sha256": "4282fc0275908194f7ee74fc902176a65f089da9b7d519e5bef9c4eafd4ff628"
+  },
+  {
+    "master": "masters/154.jpeg",
+    "stored": "public/art/154.jpg",
+    "sha256": "ffe5eb34792bad36dd9227feee7bfa5fa2318ff630d74a6770bf6fcf883138ba"
+  },
+  {
+    "master": "masters/167.jpeg",
+    "stored": "public/art/167.jpg",
+    "sha256": "cc9e25494f62ce56532b72852a821496658c112a1187328d1aa6106dccb42ad1"
+  },
+  {
+    "master": "masters/169.jpeg",
+    "stored": "public/art/169.jpg",
+    "sha256": "636b4ccda8d8cb888953b17c0fd743ac7bd9cf8e3c56a7a98785fd06a565b19e"
+  },
+  {
+    "master": "masters/171.jpeg",
+    "stored": "public/art/171.jpg",
+    "sha256": "a6d03d7d76c5e0f1ee1c8b0f63e2b22e75a993cb4cee179814c1159253c8cfed"
+  },
+  {
+    "master": "masters/173.jpeg",
+    "stored": "public/art/173.jpg",
+    "sha256": "533f4572f740c728c7f01023a785ab0e2436e7dcce111feb316f8078f1135c02"
+  },
+  {
+    "master": "masters/175.jpeg",
+    "stored": "public/art/175.jpg",
+    "sha256": "71a35a48f9f11b2b54a2bacf49a7f2ce27691f515eb4fbd0d8a3c0c9a9c33fd9"
+  },
+  {
+    "master": "masters/182.jpeg",
+    "stored": "public/art/182.jpg",
+    "sha256": "5fd126f543d73b75b7e7b86a8dacf8c18173cf1748248e979ec09546a752eb42"
+  },
+  {
+    "master": "masters/186.jpeg",
+    "stored": "public/art/186.jpg",
+    "sha256": "af32b23bcaa830b2634499adfb9cfdbeb28748d2b35ac4a26908309f78a84174"
+  },
+  {
+    "master": "masters/189.jpeg",
+    "stored": "public/art/189.jpg",
+    "sha256": "6f3837a99da931da46a29b411c3f31306a232dec666b6636009a920d1f4dc134"
+  },
+  {
+    "master": "masters/202.jpeg",
+    "stored": "public/art/202.jpg",
+    "sha256": "0c3d19ae9e74d84a7b7cb81244c24ec480a5bfcdb423d298fa079e90d95f6433"
+  },
+  {
+    "master": "masters/206.jpeg",
+    "stored": "public/art/206.jpg",
+    "sha256": "ccc840998c76f86f0ec0e931274031dcf8afcfe4755b03c1419a1b20f1f85e69"
+  },
+  {
+    "master": "masters/210.jpeg",
+    "stored": "public/art/210.jpg",
+    "sha256": "62972d71efbb77ddf1739b57499b0d0244afff462dd07bae54a63314aaf117aa"
+  },
+  {
+    "master": "masters/225.jpeg",
+    "stored": "public/art/225.jpg",
+    "sha256": "410f17573cd8143c017a5289ee8ef3b35e993162e89ec333fcd0efaf9a9be1c7"
+  },
+  {
+    "master": "masters/229.jpeg",
+    "stored": "public/art/229.jpg",
+    "sha256": "a36c8edc23fa398ef07792951fb8ad33bc46fa6c10c9bea4d4b65a43cded87ba"
+  },
+  {
+    "master": "masters/234.jpeg",
+    "stored": "public/art/234.jpg",
+    "sha256": "4447d5d1e881b094edc39e6835714bef74c229b4d5b9256f6cce0c86ef97d97c"
+  },
+  {
+    "master": "masters/238.jpeg",
+    "stored": "public/art/238.jpg",
+    "sha256": "61c09dc5c39c8cb22bdafb49c4ec066aa8b1f851aee0fa0869e5e7e47158ff92"
+  },
+  {
+    "master": "masters/24.png",
+    "stored": "masters/24.png",
+    "sha256": "f9662a448086f89ce33472bb81f696d841b81ad5c44fedd4450e90e550cfd73e"
+  },
+  {
+    "master": "masters/242.jpeg",
+    "stored": "public/art/242.jpg",
+    "sha256": "2f8a92bc90778e844beba9d161165f5f4e7710393cfa461c13a3e9825e99cb88"
+  },
+  {
+    "master": "masters/247.jpeg",
+    "stored": "public/art/247.jpg",
+    "sha256": "fe662af7cf06fe65174b56d0f1b24bc081d854663dbcfc454f8670abd2a2c42c"
+  },
+  {
+    "master": "masters/251.jpeg",
+    "stored": "public/art/251.jpg",
+    "sha256": "617e73e58b07da0b3b2304cb73ef428b7e0ce34f1b4c7b4647ceb8d6e4c4266d"
+  },
+  {
+    "master": "masters/26.jpeg",
+    "stored": "masters/26.jpeg",
+    "sha256": "670f5d662c6516bcd586c79907691e5d32756e67e47f3a8752fd105c9ff133f3"
+  },
+  {
+    "master": "masters/260.jpeg",
+    "stored": "public/art/260.jpg",
+    "sha256": "eebb0697e695ad14dd667fda55a9d72bb19bcb74680605c4895e6ab906e49fa3"
+  },
+  {
+    "master": "masters/264.jpeg",
+    "stored": "public/art/264.jpg",
+    "sha256": "6a4044ca373624ce1591c6a9581cf2877e425908553b7cbc45a20c83e2c4344f"
+  },
+  {
+    "master": "masters/266.jpeg",
+    "stored": "public/art/266.jpg",
+    "sha256": "fbac2778a8bac71c8f2822f144b8409da0568b0dc70938226090fce0fcfa48d5"
+  },
+  {
+    "master": "masters/268.jpeg",
+    "stored": "public/art/268.jpg",
+    "sha256": "f50314d8aa382118587b186edbb83a13242809652772f2c779edd17cde6cccab"
+  },
+  {
+    "master": "masters/275.jpeg",
+    "stored": "public/art/275.jpg",
+    "sha256": "8c9d85808b639e8957ee10d1bd3412844f81464926b40b6d401f2f6b834cc54e"
+  },
+  {
+    "master": "masters/277.jpeg",
+    "stored": "public/art/277.jpg",
+    "sha256": "80e5adeab290dffc240d184cd8e5c33757485ee2af2911fe296ffcf8304d9b48"
+  },
+  {
+    "master": "masters/279.jpeg",
+    "stored": "public/art/279.jpg",
+    "sha256": "dc56cbc0a73210f3bc0ce5a67f6ccc5ba1a3a165127367b158030918f802efac"
+  },
+  {
+    "master": "masters/281.jpeg",
+    "stored": "public/art/281.jpg",
+    "sha256": "9357922f802cdff0560dd3e1c14925c9fb9afb5292e0ecbb6a64ed4dc0823658"
+  },
+  {
+    "master": "masters/283.jpeg",
+    "stored": "public/art/283.jpg",
+    "sha256": "d646f0e2efaf37b7315c4f3bb80c5f5e697454417369a7dc197c212dfaff9285"
+  },
+  {
+    "master": "masters/296.png",
+    "stored": "masters/296.png",
+    "sha256": "1d61ae4d5b55602275a382eaf4815008ce1f1d6bc92c4184662c6fd687bfd475"
+  },
+  {
+    "master": "masters/298.png",
+    "stored": "masters/298.png",
+    "sha256": "551ebc22b850e0195863d906d83032b0989051e4529f76a1e86a6abf9d55b002"
+  },
+  {
+    "master": "masters/68.jpeg",
+    "stored": "public/art/68.jpg",
+    "sha256": "29045fab534164b8ac0af2b7724c183d347305a18e3203303f2f768a933438e5"
+  },
+  {
+    "master": "masters/77.jpeg",
+    "stored": "public/art/77.jpg",
+    "sha256": "4326b670767c06b7b76922019d3d820571ce7cf0cb6529ff17b8fa2012bb7f38"
+  },
+  {
+    "master": "masters/82.jpeg",
+    "stored": "public/art/82.jpg",
+    "sha256": "b538a3b36650067558c9a9f30b2f73dc039cd4d61cc16035dbc01113c51f3f84"
+  },
+  {
+    "master": "masters/87.jpeg",
+    "stored": "masters/87.jpeg",
+    "sha256": "ad1d853251d99913244a7d8bc254cbd3eba378b2761b1c4661dc80f4b391da62"
+  }
+]

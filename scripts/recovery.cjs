@@ -1,0 +1,30 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict')
+;(async()=>{
+ const browser=await chromium.launch({channel:'chrome',args:['--enable-unsafe-swiftshader']})
+ try{
+ const p=await browser.newPage()
+ const errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ await p.goto(require('node:url').pathToFileURL(process.cwd()+'/preview/index.html').href)
+ await p.waitForSelector('#scene.ready')
+ await p.evaluate(()=>{
+  window.loss=document.querySelector('canvas').getContext('webgl2').getExtension('WEBGL_lose_context')
+  loss.loseContext()
+ })
+ await p.waitForSelector('#scene:not(.ready)',{timeout:4000})
+ await p.waitForTimeout(400)
+ await p.evaluate(()=>loss.restoreContext())
+ await p.waitForSelector('#scene.ready',{timeout:4000})
+ console.log('WebGL context restored')
+ await p.emulateMedia({reducedMotion:'reduce'})
+ await p.waitForTimeout(200)
+ assert.equal(await p.locator('.publishing .piece:not([inert])').count(),10)
+ assert.equal(await p.locator('main img[alt=""]').count(),0)
+ assert.equal(await p.locator('main h2').count(),12)
+ await p.locator('#menu').click()
+ await p.keyboard.press('Escape')
+ assert.equal(await p.evaluate(()=>document.activeElement.id),'menu')
+ assert.deepEqual(errors,[])
+ console.log('motion preference, heading count, alt coverage and index focus passed')
+ }finally{await browser.close()}
+})()
