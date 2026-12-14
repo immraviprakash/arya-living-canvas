@@ -4,6 +4,8 @@
 
 An immersive, interactive portfolio designed for Arya Kambli, a multimedia artist exploring branding, publishing, visual design and digital art.
 
+**Live Website:** [whoisarya.vercel.app](https://whoisarya.vercel.app)
+
 ## Overview
 
 ARYA — THE LIVING CANVAS transforms a traditional graphic design portfolio into a continuous digital exhibition.
@@ -22,12 +24,14 @@ Every visual element, interaction and transition is designed to support the artw
 
 - **Metallic Aurora** — Procedural WebGL visuals that respond to cursor movement and scrolling.
 - **Interactive Typography** — Synchronized metallic reflections and piano-inspired letter interactions.
+- **The Living Gallery** — A continuously moving poster exhibition with seamless looping, staggered compositions and intuitive hover interactions.
 - **Cinematic Presentation** — Seamless transitions, layered compositions and carefully coordinated animations.
-- **Curated Exhibition** — Original creative works presented across 13 interconnected sections.
+- **Curated Exhibition** — Original creative works presented across interconnected sections.
 - **Unified Navigation** — Smooth single-page navigation with an interactive Index and clean URLs.
-- **Responsive Design** — Layouts adapted for different screen sizes and devices.
+- **Responsive Design** — Layouts adapted for desktop, tablet and mobile devices.
 - **Digital Identity** — Custom AK signature favicon, branded metadata and social-sharing presentation.
 - **Search-Friendly Architecture** — Server-rendered content, semantic HTML, descriptive image attributes and structured metadata.
+- **Performance-Conscious Design** — Optimized visual assets, efficient rendering and carefully managed animation behaviour.
 
 ## Creative Collections
 
@@ -52,6 +56,8 @@ The portfolio showcases a diverse range of creative disciplines:
 | WebGL & GLSL | Procedural metallic Aurora and visual rendering |
 | CSS & SVG | Responsive layouts, typography and animations |
 | Node.js & npm | Development environment and dependency management |
+| Git & GitHub | Version control and source code management |
+| Vercel | Production hosting and continuous deployment |
 
 ## Getting Started
 
@@ -65,7 +71,12 @@ Ensure the following are installed:
 
 ### Installation
 
-Clone the repository and open the project directory.
+Clone the repository:
+
+```bash
+git clone https://github.com/immraviprakash/arya-living-canvas.git
+cd arya-living-canvas
+```
 
 Install the project dependencies:
 
@@ -107,6 +118,22 @@ npm start
 
 For public deployment, configure `SITE_URL` with the final HTTPS domain to enable production metadata, canonical URLs, sitemap generation and search engine indexing.
 
+## Deployment
+
+The project is configured for deployment through Vercel using its native Next.js integration.
+
+| Configuration | Value |
+|---|---|
+| Framework | Next.js |
+| Production Branch | `main` |
+| Install Command | `npm ci` |
+| Build Command | `npm run build` |
+| Environment Variable | `SITE_URL` |
+
+Connect the GitHub repository to Vercel and configure `SITE_URL` with the assigned production domain.
+
+Subsequent updates to the production branch can be deployed automatically through the GitHub integration.
+
 ## Code Quality
 
 Run TypeScript validation:
@@ -119,6 +146,12 @@ Run ESLint:
 
 ```bash
 npm run lint
+```
+
+Validate the production build before publishing changes:
+
+```bash
+npm run build
 ```
 
 ## Design Philosophy
@@ -139,13 +172,21 @@ Arya Kambli — Multimedia Artist
 
 Ravi Prakash K
 
-## Ownership
+## Ownership & Usage
 
-This project is a privately maintained portfolio developed for Arya Kambli.
+This repository is publicly available for learning, exploration and creative inspiration.
 
-All original artwork, illustrations, designs and associated creative materials remain the property of their respective rights holders.
+The website source code and original implementation techniques authored by the developer may be studied, adapted and reused for personal, educational and commercial projects, provided appropriate attribution is maintained.
 
-Unauthorized reproduction, redistribution or commercial use is not permitted.
+Third-party dependencies and resources remain subject to their respective licenses.
+
+All original artwork, illustrations, photographs, designs, branding elements and associated creative materials remain the property of their respective rights holders.
+
+Permission to reuse the source code does not extend to the artist's creative assets, personal identity, photographs, contact information or other identifying materials.
+
+Anyone adapting this project should replace the original creative assets and personal information with their own authorized content. Reproduction or redistribution of protected artwork requires permission from the respective rights holders.
+
+Please respect the privacy, intellectual property and creative identity of everyone associated with this project.
 
 ---
 
